@@ -1,0 +1,1 @@
+_I like working at start-ups and helping with open-source projects. I'm also excited about the future of digital creation - using natural language and visual development with emerging no-code tools. That'll be nice, I think. [Read more on my blog](https://romio.substack.com/)_
